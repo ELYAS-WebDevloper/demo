@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" role="img" aria-label="Habibi Restaurant mark">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffad45"/>
+      <stop offset="1" stop-color="#f05a0a"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The open cloud suggests steam, hospitality and a fresh meal. -->
+    <path d="M27 53c-9-2-14-9-12-18 2-8 9-12 17-11 2-13 14-21 26-18 8 2 13 8 15 15 12-5 25 2 27 14 2 10-5 19-15 20"
+      stroke="#fff7eb" stroke-width="5.2"/>
+    <!-- Two crossed serving tools form a confident X, like a subtle signature. -->
+    <path d="M28 76 81 29" stroke="#fff7eb" stroke-width="6"/>
+    <path d="M35 30 88 78" stroke="url(#gold)" stroke-width="7"/>
+    <path d="M28 76 21 84M81 29l8-7M35 30l-8-7M88 78l8 8" stroke-width="4" stroke="#fff7eb"/>
+    <!-- The curved plate/bowl anchors the symbol and hints at a shared table. -->
+    <path d="M22 66c13 15 37 19 55 8" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M36 86h30" stroke="#fff7eb" stroke-width="4"/>
+    <path d="M44 93h15" stroke="#fff7eb" stroke-width="3"/>
+    <!-- Small warm accent: a spark of flavor. -->
+    <path d="M101 51l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="url(#gold)" stroke="none"/>
+  </g>
+</svg>
